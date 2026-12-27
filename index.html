@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ракурс | Пробвай визията</title>
+<meta name="description" content="Шест визии от глава до пети. Завърти подиума, докосни дреха, избери размер и добави цялата визия.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Cellipse cx='16' cy='21' rx='10' ry='4' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='M16 6v15' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/inter-tight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/look-1.webp" as="image">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="home">Ракурс</button>
+  <nav>
+    <button id="navSizes" data-t="sizes"></button>
+    <button id="lang" lang="en">EN</button>
+    <button id="bagBtn" class="bagbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span id="bagN">0</span></button>
+  </nav>
+</header>
+<main class="app" id="app">
+  <section class="stage" id="stage" tabindex="0" aria-roledescription="carousel">
+    <div class="intro" id="intro"><h1 data-t="title"></h1><p data-t="sub"></p></div>
+    <div class="lookhead" id="lookhead" aria-hidden="true"><h2 id="lookName"></h2><p id="lookNo"></p></div>
+    <button class="round close" id="closeLook" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="ring" id="ring"></div>
+    <p class="hint" data-t="hint" aria-hidden="true"></p>
+    <div class="rail" id="rail">
+      <button class="arrow" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+      <div class="segs" id="segs"></div>
+      <button class="arrow" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    </div>
+  </section>
+  <aside class="panel" id="panel">
+    <div class="panelhead"><h2><span class="wide" data-t="inlook"></span><span class="small" id="lookNameS"></span></h2><p id="count"></p></div>
+    <ul class="items" id="items"></ul>
+    <button class="cta" id="addAll"><span id="addAllT"></span><b id="addAllP"></b></button>
+  </aside>
+</main>
+<dialog class="sheet" id="sheet"><div class="grab" aria-hidden="true"></div><div id="sheetBody"></div></dialog>
+<dialog class="drawer" id="bag"><div id="bagBody"></div></dialog>
+<dialog class="modal" id="sizes"><div id="sizesBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<noscript>Сайтът има нужда от JavaScript, за да завърти подиума.</noscript>
+<script src="js/data.js?v=1"></script>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>
