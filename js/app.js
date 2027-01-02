@@ -249,7 +249,7 @@ let tt=0;function toast(m){const e=$('toast');e.textContent=m;e.classList.add('o
 
 /* ---- език и старт ---- */
 function speak(){
-  t=TXT[lang];document.documentElement.lang=lang;document.title=(lang==='bg'?'Ракурс | ':'Rakurs | ')+t.title.replace('.','');
+  t=TXT[lang];document.documentElement.lang=lang;document.title=lang==='bg'?'Мъжки и дамски дрехи в шест готови визии | Ракурс':'Clothes for men and women in six full looks | Rakurs';
   $('home').textContent=lang==='bg'?'Ракурс':'Rakurs';
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
   $('lang').textContent=lang==='bg'?'EN':'БГ';$('lang').lang=lang==='bg'?'en':'bg';$('lang').setAttribute('aria-label',lang==='bg'?'English':'Български');
