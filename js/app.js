@@ -3,6 +3,7 @@
 const $=id=>document.getElementById(id),N=LOOKS.length,mod=n=>((n%N)+N)%N;
 const calm=matchMedia('(prefers-reduced-motion: reduce)'),phone=matchMedia('(max-width:599px),(max-width:899px) and (min-height:561px)');
 const store={get(k){try{return JSON.parse(localStorage.getItem('rakurs-'+k))}catch{return null}},set(k,v){try{localStorage.setItem('rakurs-'+k,JSON.stringify(v))}catch{}}};
+{const u=new URL(location.href),w=u.searchParams.get('lang');if(w==='en'||w==='bg'){store.set('lang',w);u.searchParams.delete('lang');history.replaceState(null,'',u)}}   // ?lang=en отваря направо английския
 let lang=store.get('lang')==='en'?'en':'bg',t=TXT[lang];
 const chosen={};                       // "визия-дреха" -> размер
 let bag=(store.get('bag')||[]).filter(l=>LOOKS[l.l]?.items[l.i]&&SIZES[LOOKS[l.l].items[l.i].type].includes(l.s)&&l.q>0);
